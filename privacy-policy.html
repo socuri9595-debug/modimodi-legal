@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="모디(com.modimodi.app) 개인정보처리방침 · Modi Privacy Policy">
+<meta name="robots" content="index, follow">
+<style>*{margin:0;padding:0}h1,h2,p,ul,li,svg{display:revert}</style>
+<title>모디 개인정보처리방침 · Modi Privacy Policy</title>
+
+<style>
+  :root {
+    --paper:      #FCFCFA;
+    --ink:        #17181A;
+    --muted:      #6B6F5C;
+    --line:       #E4E6D8;
+    --accent:     #EDF29F;
+    --accent-ink: #4E5330;
+    --card:       #F5F6EC;
+
+    --measure: 64ch;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo",
+            "Noto Sans KR", "Malgun Gothic", "Hiragino Sans", "Yu Gothic UI",
+            "Noto Sans JP", "Meiryo", Roboto, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:      #131412;
+      --ink:        #ECEDE4;
+      --muted:      #9B9F8A;
+      --line:       #2C2E26;
+      --accent:     #C9CF72;
+      --accent-ink: #DDE39A;
+      --card:       #1B1D18;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper:      #131412;
+    --ink:        #ECEDE4;
+    --muted:      #9B9F8A;
+    --line:       #2C2E26;
+    --accent:     #C9CF72;
+    --accent-ink: #DDE39A;
+    --card:       #1B1D18;
+  }
+  :root[data-theme="light"] {
+    --paper:      #FCFCFA;
+    --ink:        #17181A;
+    --muted:      #6B6F5C;
+    --line:       #E4E6D8;
+    --accent:     #EDF29F;
+    --accent-ink: #4E5330;
+    --card:       #F5F6EC;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 14px 24px;
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .mark { display: block; height: 15px; width: auto; }
+  .mark path { fill: var(--ink); }
+
+  .langs { display: flex; gap: 4px; }
+
+  .langs button {
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 5px 13px;
+    cursor: pointer;
+    transition: color .15s, background-color .15s, border-color .15s;
+  }
+  .langs button:hover { color: var(--ink); border-color: var(--line); }
+  .langs button[aria-selected="true"] {
+    color: var(--accent-ink);
+    background: var(--card);
+    border-color: var(--line);
+  }
+  .langs button:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+  main { max-width: var(--measure); margin: 0 auto; padding: 56px 24px 96px; }
+
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-top: 18px;
+    padding-bottom: 28px;
+    border-bottom: 2px solid var(--ink);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .meta b { color: var(--ink); font-weight: 700; }
+
+  .lede {
+    margin: 28px 0 0;
+    font-size: 1.06rem;
+    color: var(--ink);
+  }
+
+  /* 이 문서에서 번호는 장식이 아니라 조항 번호 그 자체다 — 본문이 "제5조"처럼 서로를 번호로 참조한다. */
+  section { margin-top: 44px; }
+
+  h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0 0 12px;
+    font-size: 1.06rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  h2 .no {
+    flex: none;
+    min-width: 1.6em;
+    font-size: 0.82em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent-ink);
+    background: var(--accent);
+    border-radius: 4px;
+    padding: 1px 6px;
+    text-align: center;
+  }
+
+  p { margin: 0 0 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0 0 14px; padding-left: 0; list-style: none; }
+  li { position: relative; padding-left: 20px; margin-bottom: 9px; }
+  li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.72em;
+    width: 7px;
+    height: 2px;
+    background: var(--accent-ink);
+  }
+  li:last-child { margin-bottom: 0; }
+
+  a { color: var(--ink); text-decoration-color: var(--accent-ink); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+  .note {
+    margin: 24px 0 0;
+    padding: 14px 18px;
+    background: var(--card);
+    border-left: 3px solid var(--accent-ink);
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  footer {
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: 0 24px 72px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+
+  [hidden] { display: none !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+
+<header class="masthead">
+  <svg class="mark" viewBox="24 44.6 59.6 18.8" role="img" aria-label="MODI">
+    <path d="M24.45,45.1 L28.65,45.1 L28.65,62.9 L24.45,62.9 Z
+             M39.85,45.1 L44.05,45.1 L44.05,62.9 L39.85,62.9 Z
+             M24.45,45.1 L28.65,45.1 L36.35,62.9 L32.15,62.9 Z
+             M39.85,45.1 L44.05,45.1 L36.35,62.9 L32.15,62.9 Z" />
+    <path d="M45.25,54 a8.2,8.9 0 1,1 16.4,0 a8.2,8.9 0 1,1 -16.4,0 Z
+             M49.45,54 a4,5.7 0 1,0 8,0 a4,5.7 0 1,0 -8,0 Z" />
+    <path d="M62.85,45.1 L71.65,45.1 A6.5,8 0 0,1 78.15,53.1 L78.15,54.9 A6.5,8 0 0,1 71.65,62.9 L62.85,62.9 Z
+             M67.05,59.6 L70.55,59.6 A3.4,4.5 0 0,0 73.95,55.1 L73.95,52.9 A3.4,4.5 0 0,0 70.55,48.4 L67.05,48.4 Z" />
+    <path d="M79.35,45.1 L83.55,45.1 L83.55,62.9 L79.35,62.9 Z" />
+  </svg>
+  <div class="langs" role="tablist" aria-label="언어 / Language / 言語">
+    <button type="button" role="tab" data-lang="ko" aria-selected="true">한국어</button>
+    <button type="button" role="tab" data-lang="en" aria-selected="false">ENGLISH</button>
+    <button type="button" role="tab" data-lang="ja" aria-selected="false">日本語</button>
+  </div>
+</header>
+
+<main>
+  <!-- ── 한국어 (정본) ───────────────────────────────────────────── -->
+  <article id="doc-ko" lang="ko">
+    <h1>개인정보처리방침</h1>
+    <div class="meta">
+      <span>시행일 <b>2026년 8월 5일</b></span>
+      <span>앱 <b>모디 (com.modimodi.app)</b></span>
+    </div>
+
+    <p class="lede">모디(이하 “앱”)는 이용자의 개인정보를 소중히 여기며, 관련 법령을 준수합니다. 본 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+
+    <section>
+      <h2><span class="no">1</span>수집·저장하는 정보</h2>
+      <p>앱은 다음 정보를 이용자의 기기 안에만 저장합니다.</p>
+      <ul>
+        <li>이용자가 직접 입력한 기록: 사진, 복용 체크, 복용 약 정보, 시술 기록, 일일 기록(빠진 모발 수, 두피 상태, 활동, 메모)</li>
+        <li>앱 설정 값: 알림 시각, 언어, 잠금 설정 등</li>
+      </ul>
+      <p>위 정보는 외부 서버로 전송되지 않으며, 회사는 이용자의 사진과 기록에 접근할 수 없습니다. 앱은 회원가입이나 로그인을 요구하지 않으며, 이름·이메일·전화번호 등 이용자를 식별할 수 있는 정보를 수집하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">2</span>자동으로 수집되는 정보</h2>
+      <p>없습니다. 앱은 분석 도구나 오류 수집(크래시 리포트) 도구를 사용하지 않으며, 이용자의 사용 기록·오류 정보를 자동으로 수집해 외부로 보내지 않습니다.</p>
+      <p>앱은 광고를 게재하지 않으며, 광고 식별자를 수집하거나 이용자 행동을 추적하지 않습니다.</p>
+      <p>앱이 외부와 통신하는 경우는 다음 둘뿐이며, 어느 쪽에도 이용자의 사진이나 기록은 포함되지 않습니다.</p>
+      <ul>
+        <li>구독이 유효한지 확인하기 위한 Google Play 결제 시스템과의 통신 (제5조)</li>
+        <li>사진 자동 정렬 기능이 쓰는 기기 내 인식 모델을 Google Play 서비스에서 내려받는 통신. 사진은 기기 밖으로 나가지 않고 기기 안에서만 분석됩니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">3</span>기기 권한의 사용 목적</h2>
+      <ul>
+        <li><b>카메라</b> — 기록용 사진 촬영에만 사용합니다. 촬영한 사진은 앱 내부 저장소에만 저장되며 기기의 갤러리에는 나타나지 않습니다.</li>
+        <li><b>알림</b> — 이용자가 설정한 촬영일·기록 알림을 보내는 데만 사용합니다.</li>
+        <li><b>파일 선택·저장</b> — 이용자가 “데이터 내보내기”로 백업 파일을 저장하거나 “데이터 가져오기”로 백업 파일을 고를 때, 이용자가 직접 선택한 위치에만 접근합니다. 앱이 임의의 경로를 탐색하거나 쓰지 않습니다.</li>
+      </ul>
+      <p>각 권한은 해당 기능을 쓸 때 요청하며, 거부해도 나머지 기능은 그대로 사용할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">4</span>앱 잠금 정보</h2>
+      <ul>
+        <li>생체인증(지문·얼굴)은 운영체제가 처리하며, 앱은 생체 정보를 전달받거나 저장하지 않습니다.</li>
+        <li>PIN을 설정한 경우 해당 값은 기기 안에만 저장되며 외부로 전송되지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">5</span>결제 정보</h2>
+      <p>구독 결제는 Google Play 결제 시스템을 통해 처리되며, 앱은 카드 번호 등 결제 수단 정보를 수집·저장하지 않습니다. 앱은 구독이 유효한지 여부만 확인합니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">6</span>정보의 보관·파기</h2>
+      <ul>
+        <li>모든 기록은 기기 내에 보관되며, 이용자가 앱에서 삭제하거나 앱을 삭제(제거)하면 함께 삭제됩니다.</li>
+        <li>설정 &gt; “처음부터 다시 시작”을 실행하면 앱이 보관 중인 사진과 기록이 즉시 삭제되며 복구할 수 없습니다.</li>
+        <li>“데이터 내보내기”로 만든 백업 파일의 보관·관리 책임은 이용자에게 있습니다. 이 파일은 이용자가 지정한 위치에 저장되므로 앱이 삭제하거나 관리할 수 없습니다.</li>
+        <li>앱은 자동 클라우드 백업(Android 자동 백업)을 꺼두었습니다. 이용자의 사진과 기록이 동의 없이 외부로 복사되지 않도록 하기 위한 조치입니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">7</span>제3자 제공</h2>
+      <p>회사는 이용자의 개인정보를 제3자에게 제공하지 않으며, 제3자에게 처리를 위탁하지도 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">8</span>이용자의 권리</h2>
+      <p>이용자는 언제든지 앱 내에서 자신의 기록을 조회·수정·삭제할 수 있습니다. 모든 기록이 기기 안에만 있으므로, 별도의 열람·정정 요청 절차 없이 이용자가 직접 처리할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">9</span>아동의 개인정보</h2>
+      <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동으로부터 개인정보를 의도적으로 수집하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">10</span>문의</h2>
+      <p>개인정보 관련 문의: <a href="mailto:breezeholicmall@gmail.com">breezeholicmall@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2><span class="no">11</span>방침의 변경</h2>
+      <p>본 방침이 변경되는 경우 앱 내 공지 또는 업데이트 안내를 통해 알립니다. 중요한 변경이 있는 경우 시행일 전에 안내합니다.</p>
+    </section>
+  </article>
+
+  <!-- ── English ─────────────────────────────────────────────────── -->
+  <article id="doc-en" lang="en" hidden>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <span>Effective <b>August 5, 2026</b></span>
+      <span>App <b>Modi (com.modimodi.app)</b></span>
+    </div>
+
+    <p class="lede">Modi (the “App”) treats your personal information with care and complies with applicable law. This policy explains what the App handles and how.</p>
+
+    <p class="note">The Korean text is the authoritative version of this policy. This English translation is provided for convenience and is pending review.</p>
+
+    <section>
+      <h2><span class="no">1</span>Information collected and stored</h2>
+      <p>The App stores the following only on your device.</p>
+      <ul>
+        <li>Records you enter yourself: photos, dose check-offs, medication details, procedure records, daily records (shed hair count, scalp condition, activities, notes)</li>
+        <li>App settings: reminder times, language, lock settings, and similar</li>
+      </ul>
+      <p>None of this is sent to any external server, and we cannot access your photos or records. The App requires no sign-up or sign-in, and does not collect your name, email address, phone number, or any other information that identifies you.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">2</span>Information collected automatically</h2>
+      <p>None. The App uses no analytics and no crash-reporting tool, and does not automatically collect or send out your usage or error information.</p>
+      <p>The App shows no advertising, and does not collect advertising identifiers or track your behaviour.</p>
+      <p>The App communicates with the outside world in only two cases, and neither carries your photos or records.</p>
+      <ul>
+        <li>Communication with Google Play billing to check whether a subscription is active (section 5)</li>
+        <li>Downloading, from Google Play services, the on-device recognition model used by automatic photo alignment. Photos never leave the device and are analysed only on the device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">3</span>Why the App uses device permissions</h2>
+      <ul>
+        <li><b>Camera</b> — used only to take photos for your records. Photos are stored inside the App’s own storage and do not appear in your device gallery.</li>
+        <li><b>Notifications</b> — used only to send the capture-day and record reminders you set.</li>
+        <li><b>Choosing and saving files</b> — when you save a backup with “Export data” or pick one with “Import data”, the App touches only the location you chose yourself. It never browses or writes to arbitrary paths.</li>
+      </ul>
+      <p>Each permission is requested when you first use the feature that needs it, and declining leaves the rest of the App usable.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">4</span>App lock information</h2>
+      <ul>
+        <li>Biometrics (fingerprint, face) are handled by the operating system. The App neither receives nor stores biometric data.</li>
+        <li>If you set a PIN, it is stored only on your device and never transmitted.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">5</span>Payment information</h2>
+      <p>Subscription payments are processed by Google Play billing. The App does not collect or store card numbers or other payment details; it only checks whether a subscription is active.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">6</span>Retention and deletion</h2>
+      <ul>
+        <li>All records are kept on your device and are deleted when you delete them in the App or uninstall the App.</li>
+        <li>Running Settings &gt; “Start over” immediately deletes the photos and records the App holds, and this cannot be undone.</li>
+        <li>You are responsible for keeping and managing any backup file created with “Export data”. Because that file is saved to a location you chose, the App can neither delete nor manage it.</li>
+        <li>The App has Android auto backup turned off, so that your photos and records are never copied off the device without your consent.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">7</span>Disclosure to third parties</h2>
+      <p>We do not provide your personal information to third parties, and we do not entrust its processing to any third party.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">8</span>Your rights</h2>
+      <p>You can view, edit, and delete your records in the App at any time. Because everything is stored on your device, you can do this directly, with no separate access or correction request.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">9</span>Children’s information</h2>
+      <p>The App is not directed at children under 14 and does not knowingly collect personal information from them.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">10</span>Contact</h2>
+      <p>Privacy enquiries: <a href="mailto:breezeholicmall@gmail.com">breezeholicmall@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2><span class="no">11</span>Changes to this policy</h2>
+      <p>If this policy changes, we will announce it in the App or in the update notes. Significant changes will be announced before they take effect.</p>
+    </section>
+  </article>
+
+  <!-- ── 日本語 ──────────────────────────────────────────────────── -->
+  <article id="doc-ja" lang="ja" hidden>
+    <h1>プライバシーポリシー</h1>
+    <div class="meta">
+      <span>施行日 <b>2026年8月5日</b></span>
+      <span>アプリ <b>モディ (com.modimodi.app)</b></span>
+    </div>
+
+    <p class="lede">モディ(以下「本アプリ」)は利用者の個人情報を大切に扱い、関連法令を遵守します。本ポリシーは、本アプリがどの情報をどのように扱うかを説明します。</p>
+
+    <p class="note">本ポリシーの正文は韓国語版です。この日本語訳は参考用であり、監修は未了です。</p>
+
+    <section>
+      <h2><span class="no">1</span>収集・保存する情報</h2>
+      <p>本アプリは次の情報を利用者の端末内にのみ保存します。</p>
+      <ul>
+        <li>利用者が自分で入力した記録: 写真、服用チェック、服用する薬の情報、施術の記録、日々の記録(抜けた毛の本数、頭皮の状態、活動、メモ)</li>
+        <li>アプリの設定値: 通知時刻、言語、ロック設定など</li>
+      </ul>
+      <p>これらの情報が外部サーバーへ送信されることはなく、当方が利用者の写真や記録にアクセスすることはできません。本アプリは会員登録やログインを必要とせず、氏名・メールアドレス・電話番号など利用者を識別できる情報を収集しません。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">2</span>自動的に収集される情報</h2>
+      <p>ありません。本アプリは分析ツールやエラー収集(クラッシュレポート)ツールを使用せず、利用者の利用状況やエラー情報を自動的に収集して外部へ送ることはありません。</p>
+      <p>本アプリは広告を表示せず、広告識別子の収集や利用者の行動追跡も行いません。</p>
+      <p>本アプリが外部と通信するのは次の2つの場合だけで、いずれにも利用者の写真や記録は含まれません。</p>
+      <ul>
+        <li>サブスクリプションが有効かどうかを確認するための Google Play 決済システムとの通信(第5条)</li>
+        <li>写真の自動位置合わせが使う端末内の認識モデルを Google Play 開発者サービスから取得する通信。写真が端末の外に出ることはなく、端末内でのみ解析されます。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">3</span>端末の権限を使う目的</h2>
+      <ul>
+        <li><b>カメラ</b> — 記録用の写真撮影にのみ使用します。撮影した写真はアプリ内部のストレージにのみ保存され、端末のギャラリーには表示されません。</li>
+        <li><b>通知</b> — 利用者が設定した撮影日・記録の通知を送るためだけに使用します。</li>
+        <li><b>ファイルの選択・保存</b> — 「データの書き出し」でバックアップを保存する場合、または「データの取り込み」でバックアップを選ぶ場合に、利用者が自分で選んだ場所にのみアクセスします。任意のパスを探索したり書き込んだりすることはありません。</li>
+      </ul>
+      <p>各権限はその機能を使うときに要求し、拒否しても他の機能はそのまま利用できます。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">4</span>アプリロックの情報</h2>
+      <ul>
+        <li>生体認証(指紋・顔)は OS が処理し、本アプリが生体情報を受け取ったり保存したりすることはありません。</li>
+        <li>PIN を設定した場合、その値は端末内にのみ保存され、外部へ送信されません。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">5</span>決済情報</h2>
+      <p>サブスクリプションの決済は Google Play の決済システムを通じて処理され、本アプリはカード番号などの決済手段の情報を収集・保存しません。本アプリはサブスクリプションが有効かどうかのみを確認します。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">6</span>情報の保管・破棄</h2>
+      <ul>
+        <li>すべての記録は端末内に保管され、利用者がアプリ内で削除するか、アプリを削除(アンインストール)すると一緒に削除されます。</li>
+        <li>設定 &gt;「最初からやり直す」を実行すると、本アプリが保持している写真と記録は直ちに削除され、復元できません。</li>
+        <li>「データの書き出し」で作成したバックアップファイルの保管・管理の責任は利用者にあります。このファイルは利用者が指定した場所に保存されるため、本アプリが削除・管理することはできません。</li>
+        <li>本アプリは Android の自動バックアップを無効にしています。利用者の写真と記録が同意なく外部へ複製されないようにするための措置です。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="no">7</span>第三者提供</h2>
+      <p>当方は利用者の個人情報を第三者へ提供せず、第三者へ処理を委託することもありません。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">8</span>利用者の権利</h2>
+      <p>利用者はいつでもアプリ内で自分の記録を閲覧・修正・削除できます。すべての記録が端末内にのみあるため、別途の開示・訂正請求の手続きなしに利用者が直接行えます。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">9</span>子どもの個人情報</h2>
+      <p>本アプリは14歳未満の子どもを対象としておらず、子どもから個人情報を意図的に収集することはありません。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">10</span>お問い合わせ</h2>
+      <p>個人情報に関するお問い合わせ: <a href="mailto:breezeholicmall@gmail.com">breezeholicmall@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2><span class="no">11</span>ポリシーの変更</h2>
+      <p>本ポリシーが変更される場合は、アプリ内のお知らせまたはアップデート案内でお知らせします。重要な変更がある場合は施行日の前にご案内します。</p>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <p>모디 · Modi — com.modimodi.app · breezeholicmall@gmail.com</p>
+</footer>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll(".langs button");
+    var docs = { ko: document.getElementById("doc-ko"), en: document.getElementById("doc-en"), ja: document.getElementById("doc-ja") };
+
+    function show(lang) {
+      Object.keys(docs).forEach(function (key) { docs[key].hidden = key !== lang; });
+      buttons.forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.lang === lang)); });
+      document.documentElement.lang = lang;
+      window.scrollTo({ top: 0 });
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () { show(b.dataset.lang); });
+    });
+
+    // 브라우저 언어에 맞춰 처음 보이는 언어를 고른다 — 그 외에는 정본인 한국어.
+    var preferred = (navigator.language || "ko").slice(0, 2);
+    if (preferred === "en" || preferred === "ja") show(preferred);
+  })();
+</script>
+
+</body>
+</html>
