@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="모디(com.modimodi.app) 이용약관 · Modi Terms of Service">
+<meta name="robots" content="index, follow">
+<style>*{margin:0;padding:0}h1,h2,p,ul,li,svg{display:revert}</style>
+<title>모디 이용약관 · Modi Terms of Service</title>
+
+<style>
+  :root {
+    --paper:      #FCFCFA;
+    --ink:        #17181A;
+    --muted:      #6B6F5C;
+    --line:       #E4E6D8;
+    --accent:     #EDF29F;
+    --accent-ink: #4E5330;
+    --card:       #F5F6EC;
+
+    --measure: 64ch;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo",
+            "Noto Sans KR", "Malgun Gothic", "Hiragino Sans", "Yu Gothic UI",
+            "Noto Sans JP", "Meiryo", Roboto, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:      #131412;
+      --ink:        #ECEDE4;
+      --muted:      #9B9F8A;
+      --line:       #2C2E26;
+      --accent:     #C9CF72;
+      --accent-ink: #DDE39A;
+      --card:       #1B1D18;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper:      #131412;
+    --ink:        #ECEDE4;
+    --muted:      #9B9F8A;
+    --line:       #2C2E26;
+    --accent:     #C9CF72;
+    --accent-ink: #DDE39A;
+    --card:       #1B1D18;
+  }
+  :root[data-theme="light"] {
+    --paper:      #FCFCFA;
+    --ink:        #17181A;
+    --muted:      #6B6F5C;
+    --line:       #E4E6D8;
+    --accent:     #EDF29F;
+    --accent-ink: #4E5330;
+    --card:       #F5F6EC;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 14px 24px;
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .mark { display: block; height: 15px; width: auto; }
+  .mark path { fill: var(--ink); }
+
+  .langs { display: flex; gap: 4px; }
+
+  .langs button {
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 5px 13px;
+    cursor: pointer;
+    transition: color .15s, background-color .15s, border-color .15s;
+  }
+  .langs button:hover { color: var(--ink); border-color: var(--line); }
+  .langs button[aria-selected="true"] {
+    color: var(--accent-ink);
+    background: var(--card);
+    border-color: var(--line);
+  }
+  .langs button:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+  main { max-width: var(--measure); margin: 0 auto; padding: 56px 24px 96px; }
+
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-top: 18px;
+    padding-bottom: 28px;
+    border-bottom: 2px solid var(--ink);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .meta b { color: var(--ink); font-weight: 700; }
+
+  .lede {
+    margin: 28px 0 0;
+    font-size: 1.06rem;
+    color: var(--ink);
+  }
+
+  /* 이 문서에서 번호는 장식이 아니라 조항 번호 그 자체다. */
+  section { margin-top: 44px; }
+
+  h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0 0 12px;
+    font-size: 1.06rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  h2 .no {
+    flex: none;
+    min-width: 1.6em;
+    font-size: 0.82em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent-ink);
+    background: var(--accent);
+    border-radius: 4px;
+    padding: 1px 6px;
+    text-align: center;
+  }
+
+  p { margin: 0 0 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol { margin: 0 0 14px; padding-left: 0; list-style: none; }
+  li { position: relative; padding-left: 20px; margin-bottom: 9px; }
+  li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.72em;
+    width: 7px;
+    height: 2px;
+    background: var(--accent-ink);
+  }
+  /* 번호가 의미를 갖는 항(1., 2. …)은 막대 대신 숫자를 그대로 쓴다. */
+  ol { counter-reset: clause; }
+  ol > li { counter-increment: clause; padding-left: 26px; }
+  ol > li::before {
+    content: counter(clause) ".";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: auto;
+    height: auto;
+    background: none;
+    color: var(--accent-ink);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  li:last-child { margin-bottom: 0; }
+
+  a { color: var(--ink); text-decoration-color: var(--accent-ink); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+  .note {
+    margin: 24px 0 0;
+    padding: 14px 18px;
+    background: var(--card);
+    border-left: 3px solid var(--accent-ink);
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  footer {
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: 0 24px 72px;
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  footer p { margin: 0 0 8px; }
+
+  [hidden] { display: none !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+
+<header class="masthead">
+  <svg class="mark" viewBox="24 44.6 59.6 18.8" role="img" aria-label="MODI">
+    <path d="M24.45,45.1 L28.65,45.1 L28.65,62.9 L24.45,62.9 Z
+             M39.85,45.1 L44.05,45.1 L44.05,62.9 L39.85,62.9 Z
+             M24.45,45.1 L28.65,45.1 L36.35,62.9 L32.15,62.9 Z
+             M39.85,45.1 L44.05,45.1 L36.35,62.9 L32.15,62.9 Z" />
+    <path d="M45.25,54 a8.2,8.9 0 1,1 16.4,0 a8.2,8.9 0 1,1 -16.4,0 Z
+             M49.45,54 a4,5.7 0 1,0 8,0 a4,5.7 0 1,0 -8,0 Z" />
+    <path d="M62.85,45.1 L71.65,45.1 A6.5,8 0 0,1 78.15,53.1 L78.15,54.9 A6.5,8 0 0,1 71.65,62.9 L62.85,62.9 Z
+             M67.05,59.6 L70.55,59.6 A3.4,4.5 0 0,0 73.95,55.1 L73.95,52.9 A3.4,4.5 0 0,0 70.55,48.4 L67.05,48.4 Z" />
+    <path d="M79.35,45.1 L83.55,45.1 L83.55,62.9 L79.35,62.9 Z" />
+  </svg>
+  <div class="langs" role="tablist" aria-label="언어 / Language / 言語">
+    <button type="button" role="tab" data-lang="ko" aria-selected="true">한국어</button>
+    <button type="button" role="tab" data-lang="en" aria-selected="false">ENGLISH</button>
+    <button type="button" role="tab" data-lang="ja" aria-selected="false">日本語</button>
+  </div>
+</header>
+
+<main>
+  <!-- ── 한국어 (정본) ───────────────────────────────────────────── -->
+  <article id="doc-ko" lang="ko">
+    <h1>이용약관</h1>
+    <div class="meta">
+      <span>시행일 <b>2026년 8월 5일</b></span>
+      <span>앱 <b>모디 (com.modimodi.app)</b></span>
+    </div>
+
+    <p class="lede">본 약관은 모디(이하 “앱”)의 이용 조건 및 이용자와 개발자 간의 권리·의무를 규정합니다.</p>
+
+    <section>
+      <h2><span class="no">1</span>목적</h2>
+      <p>본 약관은 모디(이하 “앱”)의 이용 조건 및 이용자와 개발자 간의 권리·의무를 규정합니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">2</span>서비스 내용</h2>
+      <p>앱은 이용자가 자신의 머리 상태를 사진과 기록으로 관리할 수 있도록 돕는 기록 도구입니다. 앱은 다음을 제공하지 않습니다.</p>
+      <ul>
+        <li>의료 행위, 진단, 치료 효과에 대한 판단</li>
+        <li>특정 약품·시술·제품의 권유 또는 추천</li>
+      </ul>
+      <p>앱의 모든 기록과 표시는 이용자가 입력한 사실의 정리이며, 의학적 판단이 필요한 경우 반드시 의료 전문가와 상담하시기 바랍니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">3</span>계정</h2>
+      <p>앱은 별도의 회원가입이나 로그인을 요구하지 않습니다. 모든 기록은 이용자의 기기에만 저장되며, 기기 간에 자동으로 동기화되지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">4</span>구독 및 결제</h2>
+      <ol>
+        <li>앱의 일부 기능은 유료 구독(프리미엄)으로 제공됩니다.</li>
+        <li>구독은 Google Play를 통해 결제되며, 별도 해지하지 않으면 매 결제 주기마다 자동 갱신됩니다.</li>
+        <li>구독 해지: Google Play 스토어 &gt; 정기 결제에서 언제든지 해지할 수 있으며, 해지 시 현재 결제 주기 종료 시점까지 프리미엄이 유지됩니다.</li>
+        <li>환불: Google Play의 환불 정책을 따릅니다. 결제는 Google Play가 처리하므로 환불 요청도 Google Play를 통해 진행됩니다.</li>
+        <li>무료 체험이 제공되는 경우, 체험 기간이 끝나기 전에 해지하지 않으면 유료 구독으로 자동 전환됩니다.</li>
+        <li>구독 가격이나 구성이 변경되는 경우 사전에 안내하며, 변경은 이미 결제된 주기에는 적용되지 않습니다.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">5</span>데이터의 책임</h2>
+      <ol>
+        <li>모든 기록은 이용자의 기기에 저장됩니다. 기기 변경·초기화·앱 삭제 시 데이터가 손실될 수 있으며, 이용자는 “데이터 내보내기”로 백업할 수 있습니다.</li>
+        <li>백업 파일의 보관 책임은 이용자에게 있습니다.</li>
+        <li>설정의 “처음부터 다시 시작”은 되돌릴 수 없습니다. 실행 전 백업을 권장합니다.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">6</span>금지 행위</h2>
+      <p>이용자는 앱을 법령에 위반되는 목적으로 사용하거나, 앱을 무단 복제·개작·배포해서는 안 됩니다. 또한 타인의 사진이나 정보를 동의 없이 앱에 기록해서는 안 됩니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">7</span>지식재산권</h2>
+      <p>앱과 앱에 포함된 디자인·문구·이미지에 대한 권리는 개발자에게 있습니다. 이용자가 앱에 입력한 사진과 기록에 대한 권리는 이용자에게 있으며, 개발자는 이에 대해 어떠한 권리도 주장하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">8</span>책임의 한계</h2>
+      <ol>
+        <li>앱은 “있는 그대로” 제공되며, 개발자는 기록의 의학적 해석에 대한 책임을 지지 않습니다.</li>
+        <li>천재지변, 기기 문제 등 개발자의 합리적 통제를 벗어난 사유로 인한 손해에 대해서는 책임을 지지 않습니다.</li>
+        <li>앱이 제공하는 자동 촬영·자동 정렬 등의 보조 기능은 완전한 정확성을 보장하지 않습니다.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">9</span>서비스의 변경·중단</h2>
+      <p>개발자는 앱의 기능을 변경하거나 서비스 제공을 중단할 수 있습니다. 유료 구독 중 서비스가 중단되는 경우 Google Play의 정책에 따라 처리합니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">10</span>미성년자의 이용</h2>
+      <p>만 14세 미만은 앱을 이용할 수 없습니다. 미성년자가 결제하는 경우 법정대리인의 동의가 필요합니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">11</span>약관의 변경</h2>
+      <p>약관이 변경되는 경우 앱 내 공지를 통해 알리며, 변경 후 계속 이용하는 경우 변경에 동의한 것으로 봅니다. 이용자가 변경에 동의하지 않는 경우 앱 이용을 중단하고 삭제할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">12</span>준거법 및 관할</h2>
+      <p>본 약관은 대한민국 법령에 따라 해석되며, 분쟁이 발생하는 경우 민사소송법이 정한 관할 법원에 제기합니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">13</span>문의</h2>
+      <p><a href="mailto:breezeholicmall@gmail.com">breezeholicmall@gmail.com</a></p>
+    </section>
+  </article>
+
+  <!-- ── English ─────────────────────────────────────────────────── -->
+  <article id="doc-en" lang="en" hidden>
+    <h1>Terms of Service</h1>
+    <div class="meta">
+      <span>Effective <b>August 5, 2026</b></span>
+      <span>App <b>Modi (com.modimodi.app)</b></span>
+    </div>
+
+    <p class="lede">These terms set out the conditions for using Modi (the “App”) and the rights and obligations between you and the developer.</p>
+
+    <p class="note">The Korean text is the authoritative version of these terms. This English translation is provided for convenience and is pending review.</p>
+
+    <section>
+      <h2><span class="no">1</span>Purpose</h2>
+      <p>These terms set out the conditions for using Modi (the “App”) and the rights and obligations between you and the developer.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">2</span>What the service is</h2>
+      <p>The App is a record-keeping tool that helps you track your hair condition with photos and notes. The App does not provide:</p>
+      <ul>
+        <li>medical practice, diagnosis, or any judgement about treatment effectiveness</li>
+        <li>endorsement or recommendation of particular medications, procedures, or products</li>
+      </ul>
+      <p>Everything the App records and displays is an arrangement of what you entered. When a medical judgement is needed, please consult a healthcare professional.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">3</span>Accounts</h2>
+      <p>The App requires no sign-up or sign-in. All records are stored only on your device and are not synced automatically between devices.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">4</span>Subscription and payment</h2>
+      <ol>
+        <li>Some features are offered through a paid subscription (Premium).</li>
+        <li>Subscriptions are billed through Google Play and renew automatically each billing period unless cancelled.</li>
+        <li>Cancelling: you can cancel at any time in Google Play Store &gt; Subscriptions. Premium remains active until the end of the current billing period.</li>
+        <li>Refunds: Google Play’s refund policy applies. Because Google Play processes payment, refund requests go through Google Play.</li>
+        <li>Where a free trial is offered, it converts to a paid subscription automatically unless cancelled before the trial ends.</li>
+        <li>If the price or contents of a subscription change, we will announce it in advance, and the change will not apply to a period already paid for.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">5</span>Responsibility for data</h2>
+      <ol>
+        <li>All records are stored on your device. Changing, resetting, or uninstalling can lose that data, and you can back it up with “Export data”.</li>
+        <li>You are responsible for keeping any backup file.</li>
+        <li>“Start over” in Settings cannot be undone. We recommend backing up first.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">6</span>Prohibited conduct</h2>
+      <p>You must not use the App for any unlawful purpose, or copy, modify, or distribute it without permission. You must not record another person’s photos or information in the App without their consent.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">7</span>Intellectual property</h2>
+      <p>Rights in the App and in its design, wording, and images belong to the developer. Rights in the photos and records you enter belong to you, and the developer claims no rights over them.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">8</span>Limitation of liability</h2>
+      <ol>
+        <li>The App is provided “as is”. The developer is not responsible for any medical interpretation of your records.</li>
+        <li>The developer is not liable for damage arising from causes beyond reasonable control, such as natural disasters or device faults.</li>
+        <li>Assistive features such as automatic capture and automatic alignment do not guarantee complete accuracy.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">9</span>Changes to and discontinuation of the service</h2>
+      <p>The developer may change the App’s features or stop providing the service. If the service stops during a paid subscription, it will be handled according to Google Play’s policies.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">10</span>Use by minors</h2>
+      <p>The App may not be used by anyone under 14. Where a minor makes a purchase, the consent of a legal guardian is required.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">11</span>Changes to these terms</h2>
+      <p>If these terms change, we will announce it in the App, and continuing to use the App after the change is taken as agreement to it. If you do not agree, you may stop using the App and delete it.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">12</span>Governing law and jurisdiction</h2>
+      <p>These terms are interpreted under the laws of the Republic of Korea, and any dispute will be brought before the court having jurisdiction under the Civil Procedure Act.</p>
+    </section>
+
+    <section>
+      <h2><span class="no">13</span>Contact</h2>
+      <p><a href="mailto:breezeholicmall@gmail.com">breezeholicmall@gmail.com</a></p>
+    </section>
+  </article>
+
+  <!-- ── 日本語 ──────────────────────────────────────────────────── -->
+  <article id="doc-ja" lang="ja" hidden>
+    <h1>利用規約</h1>
+    <div class="meta">
+      <span>施行日 <b>2026年8月5日</b></span>
+      <span>アプリ <b>モディ (com.modimodi.app)</b></span>
+    </div>
+
+    <p class="lede">本規約は、モディ(以下「本アプリ」)の利用条件および利用者と開発者との権利・義務を定めます。</p>
+
+    <p class="note">本規約の正文は韓国語版です。この日本語訳は参考用であり、監修は未了です。</p>
+
+    <section>
+      <h2><span class="no">1</span>目的</h2>
+      <p>本規約は、モディ(以下「本アプリ」)の利用条件および利用者と開発者との権利・義務を定めます。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">2</span>サービスの内容</h2>
+      <p>本アプリは、利用者が自分の髪の状態を写真と記録で管理できるように支援する記録ツールです。本アプリは次のものを提供しません。</p>
+      <ul>
+        <li>医療行為、診断、治療効果についての判断</li>
+        <li>特定の医薬品・施術・製品の勧誘または推奨</li>
+      </ul>
+      <p>本アプリのすべての記録と表示は、利用者が入力した事実を整理したものです。医学的な判断が必要な場合は、必ず医療の専門家にご相談ください。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">3</span>アカウント</h2>
+      <p>本アプリは会員登録やログインを必要としません。すべての記録は利用者の端末にのみ保存され、端末間で自動的に同期されることはありません。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">4</span>サブスクリプションおよび決済</h2>
+      <ol>
+        <li>本アプリの一部の機能は有料サブスクリプション(プレミアム)として提供されます。</li>
+        <li>サブスクリプションは Google Play を通じて決済され、解約しない限り決済周期ごとに自動更新されます。</li>
+        <li>解約: Google Play ストア &gt; 定期購入からいつでも解約でき、解約後も現在の決済周期の終了時点までプレミアムが維持されます。</li>
+        <li>返金: Google Play の返金ポリシーに従います。決済は Google Play が処理するため、返金の請求も Google Play を通じて行います。</li>
+        <li>無料トライアルが提供される場合、トライアル期間の終了前に解約しないと有料サブスクリプションへ自動的に切り替わります。</li>
+        <li>サブスクリプションの価格や構成が変更される場合は事前にご案内し、変更はすでに決済された周期には適用されません。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">5</span>データの責任</h2>
+      <ol>
+        <li>すべての記録は利用者の端末に保存されます。端末の変更・初期化・アプリの削除によりデータが失われる場合があり、利用者は「データの書き出し」でバックアップできます。</li>
+        <li>バックアップファイルの保管責任は利用者にあります。</li>
+        <li>設定の「最初からやり直す」は元に戻せません。実行前のバックアップを推奨します。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">6</span>禁止行為</h2>
+      <p>利用者は、本アプリを法令に違反する目的で使用したり、本アプリを無断で複製・改変・配布したりしてはなりません。また、他人の写真や情報を同意なく本アプリに記録してはなりません。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">7</span>知的財産権</h2>
+      <p>本アプリおよび本アプリに含まれるデザイン・文言・画像に関する権利は開発者に帰属します。利用者が本アプリに入力した写真と記録に関する権利は利用者に帰属し、開発者はこれについていかなる権利も主張しません。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">8</span>責任の制限</h2>
+      <ol>
+        <li>本アプリは「現状のまま」提供され、開発者は記録の医学的解釈について責任を負いません。</li>
+        <li>天災、端末の不具合など、開発者の合理的な支配を超える事由による損害については責任を負いません。</li>
+        <li>自動撮影・自動位置合わせなどの補助機能は、完全な正確性を保証するものではありません。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="no">9</span>サービスの変更・中止</h2>
+      <p>開発者は本アプリの機能を変更し、またはサービスの提供を中止することがあります。有料サブスクリプション中にサービスが中止される場合は、Google Play のポリシーに従って処理します。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">10</span>未成年者の利用</h2>
+      <p>14歳未満は本アプリを利用できません。未成年者が決済する場合は法定代理人の同意が必要です。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">11</span>規約の変更</h2>
+      <p>規約が変更される場合はアプリ内のお知らせでお知らせし、変更後も継続して利用する場合は変更に同意したものとみなします。変更に同意しない場合は、本アプリの利用を中止して削除することができます。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">12</span>準拠法および管轄</h2>
+      <p>本規約は大韓民国の法令に従って解釈され、紛争が生じた場合は民事訴訟法が定める管轄裁判所に提起します。</p>
+    </section>
+
+    <section>
+      <h2><span class="no">13</span>お問い合わせ</h2>
+      <p><a href="mailto:breezeholicmall@gmail.com">breezeholicmall@gmail.com</a></p>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <p><a href="privacy-policy.html">개인정보처리방침 · Privacy Policy · プライバシーポリシー</a></p>
+  <p>모디 · Modi — com.modimodi.app · breezeholicmall@gmail.com</p>
+</footer>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll(".langs button");
+    var docs = { ko: document.getElementById("doc-ko"), en: document.getElementById("doc-en"), ja: document.getElementById("doc-ja") };
+
+    function show(lang) {
+      Object.keys(docs).forEach(function (key) { docs[key].hidden = key !== lang; });
+      buttons.forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.lang === lang)); });
+      document.documentElement.lang = lang;
+      window.scrollTo({ top: 0 });
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () { show(b.dataset.lang); });
+    });
+
+    // 브라우저 언어에 맞춰 처음 보이는 언어를 고른다 — 그 외에는 정본인 한국어.
+    var preferred = (navigator.language || "ko").slice(0, 2);
+    if (preferred === "en" || preferred === "ja") show(preferred);
+  })();
+</script>
+
+</body>
+</html>
