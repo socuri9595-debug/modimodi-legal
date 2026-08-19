@@ -589,27 +589,51 @@
   <p>모디 · Modi — com.modimodi.app · breezeholicmall@gmail.com</p>
 </footer>
 
-<script>
-  (function () {
+<script>(function () {
     var buttons = document.querySelectorAll(".langs button");
     var docs = { ko: document.getElementById("doc-ko"), en: document.getElementById("doc-en"), ja: document.getElementById("doc-ja") };
 
-    function show(lang) {
+    function isLang(v) { return v === "ko" || v === "en" || v === "ja"; }
+
+    // 주소의 #en·#ja·#ko를 언어 지정으로 읽는다. 이게 있으면 영어권 사용자에게
+    // "탭에서 English를 고르세요"라고 덧붙이지 않고 링크 하나만 건네면 된다.
+    function langFromHash() {
+      var h = (window.location.hash || "").replace("#", "").toLowerCase();
+      return isLang(h) ? h : null;
+    }
+
+    function show(lang, opts) {
+      opts = opts || {};
       Object.keys(docs).forEach(function (key) { docs[key].hidden = key !== lang; });
       buttons.forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.lang === lang)); });
       document.documentElement.lang = lang;
-      window.scrollTo({ top: 0 });
+      // 주소를 갈아끼우되 방문 기록은 늘리지 않는다 — 탭을 몇 번 눌렀다고 뒤로가기가
+      // 그만큼 막히면 성가시다. 대신 지금 보는 언어가 주소에 남아 그대로 공유된다.
+      if (opts.updateHash && window.location.hash !== "#" + lang) {
+        history.replaceState(null, "", "#" + lang);
+      }
+      if (opts.scroll) window.scrollTo({ top: 0 });
     }
 
     buttons.forEach(function (b) {
-      b.addEventListener("click", function () { show(b.dataset.lang); });
+      b.addEventListener("click", function () { show(b.dataset.lang, { updateHash: true, scroll: true }); });
     });
 
-    // 브라우저 언어에 맞춰 처음 보이는 언어를 고른다 — 그 외에는 정본인 한국어.
-    var preferred = (navigator.language || "ko").slice(0, 2);
-    if (preferred === "en" || preferred === "ja") show(preferred);
-  })();
-</script>
+    // 처음 보일 언어: 주소의 해시가 가장 우선하고, 없으면 브라우저 언어,
+    // 그것도 아니면 정본인 한국어.
+    var initial = langFromHash();
+    if (!initial) {
+      var preferred = (navigator.language || "ko").slice(0, 2);
+      initial = isLang(preferred) ? preferred : "ko";
+    }
+    show(initial);
+
+    // 뒤로·앞으로로 해시가 바뀌면 따라간다.
+    window.addEventListener("hashchange", function () {
+      var lang = langFromHash();
+      if (lang) show(lang, { scroll: true });
+    });
+  })();</script>
 
 </body>
 </html>
